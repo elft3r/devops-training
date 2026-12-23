@@ -12,6 +12,13 @@ updates:
     cooldown:
       default-days: 7
     groups:
+      # All open security fixes in one pull request.
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+      # These two only work in the same version.
+      react:
+        patterns: ["react", "react-dom"]
       packages-minor-patch:
         patterns: ["*"]
         update-types: [minor, patch]
