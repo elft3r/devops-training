@@ -1,0 +1,20 @@
+---
+# Used by the preview and by the deploy, so both build the site the same way.
+name: Build site
+description: Install the packages and build the site into the folder "build"
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version: 24
+        cache: npm
+
+    - name: Install dependencies
+      shell: bash
+      run: npm ci
+
+    - name: Build site
+      shell: bash
+      run: npm run build
