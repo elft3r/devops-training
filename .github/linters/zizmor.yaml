@@ -1,0 +1,11 @@
+---
+rules:
+  unpinned-uses:
+    config:
+      policies:
+        # My own shared workflows follow main on purpose, so a fix reaches every repository.
+        "elft3r/elft3r/*": ref-pin
+        "*": hash-pin
+  # Only suggests a newer way to write "./.github/actions/...".
+  self-repository:
+    disable: true
