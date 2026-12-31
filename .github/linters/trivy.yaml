@@ -1,9 +1,0 @@
----
-# Super-linter's default without "vuln": Dependabot already reports vulnerable packages, and
-# most of them can't be fixed here until Docusaurus updates them.
-exit-code: 1
-scan:
-  disable-telemetry: true
-  scanners:
-    - misconfig
-    - secret
