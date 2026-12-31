@@ -12,6 +12,7 @@ const config = {
   url: "https://devops-training.new-bridge.dev",
   baseUrl: "/",
   onBrokenLinks: "throw",
+  onBrokenAnchors: "throw",
   favicon: "img/favicon.ico",
   trailingSlash: false,
 
