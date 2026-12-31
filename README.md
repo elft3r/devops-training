@@ -17,4 +17,4 @@ learn about DevOps. And also helps me collect all the different resources, that
 I keep searching for, again and again, when someone asks me about something, I
 already forgot again.
 
-So get starting browsing around: https://devops-training.new-bridge.dev
+So get starting browsing around: <https://devops-training.new-bridge.dev>
